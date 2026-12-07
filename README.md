@@ -60,7 +60,7 @@ Open http://localhost:5000/login after configuring local port forwarding.
 - Environment-based AWS configuration
 - Sensitive files excluded from Git
 
-- ## AWS Architecture Diagram
+  ## AWS Architecture Diagram
 
 ```mermaid
 flowchart TD
