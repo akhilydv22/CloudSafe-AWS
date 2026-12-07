@@ -75,3 +75,22 @@ flowchart TD
     J[Linux systemd Service] --> D
 ```
 
+## Project Screenshots
+
+### 1. CloudSafe Login Page
+![Login Page](screenshots/login.png)
+
+### 2. CloudSafe Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 3. File Upload
+![File Upload](screenshots/upload.png)
+
+### 4. AWS EC2 Instance
+![EC2 Instance](screenshots/ec2.png)
+
+### 5. Amazon S3 Storage
+![S3 Storage](screenshots/s3.png)
+
+### 6. CloudWatch Monitoring
+![CloudWatch](screenshots/cloudwatch.png)
