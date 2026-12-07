@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pem
+*.key
+.env
+.env.*
+.cloudsafe-auth.json
+.aws/
+venv/
+venv312/
+*.log
+*.bak
+*.backup
+app.py.*
