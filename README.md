@@ -59,3 +59,19 @@ Open http://localhost:5000/login after configuring local port forwarding.
 - Private SSH access
 - Environment-based AWS configuration
 - Sensitive files excluded from Git
+
+- ## AWS Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[User / Web Browser] --> B[Secure SSH Tunnel - Port 22]
+    B --> C[Amazon EC2 - Linux 2023]
+    C --> D[Gunicorn - Port 5000]
+    D --> E[Python Flask Application]
+    E --> F[Amazon S3 Private Bucket]
+    G[AWS IAM Role] -.-> E
+    C --> H[Amazon CloudWatch]
+    H --> I[CPU Alarm - 80%]
+    J[Linux systemd Service] --> D
+```
+
